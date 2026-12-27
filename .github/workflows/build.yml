@@ -1,0 +1,14 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          # тут команди з README (кроки 1–4)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prototype2-ios
+          path: local/build-ios/prototype2.app
